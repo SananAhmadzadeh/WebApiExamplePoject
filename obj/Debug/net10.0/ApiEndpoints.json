@@ -1,0 +1,81 @@
+[
+  {
+    "ContainingType": "WebApiExamplePoject2.Controllers.StudentsController",
+    "Method": "AddStudent",
+    "RelativePath": "api/Students/AddStudent",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dtoStudent",
+        "Type": "WebApiExamplePoject2.Entities.DTOs.StudentDTOs.AddStudentDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "WebApiExamplePoject2.Controllers.StudentsController",
+    "Method": "DeleteStudent",
+    "RelativePath": "api/Students/DeleteStudent",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "WebApiExamplePoject2.Controllers.StudentsController",
+    "Method": "GetAllStudents",
+    "RelativePath": "api/Students/GetAllStudents",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "WebApiExamplePoject2.Controllers.StudentsController",
+    "Method": "GetStudentById",
+    "RelativePath": "api/Students/GetStudentById/Id",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "WebApiExamplePoject2.Controllers.StudentsController",
+    "Method": "UpdateStudent",
+    "RelativePath": "api/Students/UpdateStudent",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "dtoStudent",
+        "Type": "WebApiExamplePoject2.Entities.DTOs.StudentDTOs.UpdateStudentDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]
